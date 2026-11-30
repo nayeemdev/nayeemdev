@@ -11,8 +11,6 @@ Lately I've been going deep on agentic AI. Building with Claude Code, MCP server
 Open to connecting on backend architecture, cloud systems, and agentic engineering.
 </p>
 
-[![Contact me on Codementor](https://www.codementor.io/m-badges/nayeemdev/find-me-on-cm-b.svg)](https://www.codementor.io/@nayeemdev?refer=badge)
-
 </br>
  <div id="badges">
    <a href="https://www.linkedin.com/in/nayeemdev">
